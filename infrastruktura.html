@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projekt budowy infrastruktury drogowej | Routel</title>
+  <meta
+    name="description"
+    content="Projekt budowy infrastruktury drogowej dla 5 budynków mieszkalnych wielorodzinnych. Zakres opracowania, parametry drogi i materiały projektowe."
+  />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .project-detail-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      gap: clamp(24px, 4vw, 48px);
+      align-items: start;
+    }
+
+    .project-detail-back {
+      justify-self: start;
+      text-decoration: underline;
+    }
+
+    .project-detail-gallery,
+    .project-detail-description {
+      min-width: 0;
+    }
+
+    .project-detail-layout h2 {
+      margin-bottom: 16px;
+    }
+
+    .project-detail-gallery figure {
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      background: var(--color-light);
+    }
+
+    .project-detail-gallery figure + figure {
+      margin-top: 16px;
+    }
+
+    .project-detail-gallery figure a,
+    .project-detail-gallery img {
+      display: block;
+    }
+
+    .project-detail-gallery img {
+      width: 100%;
+      height: auto;
+    }
+
+    .project-detail-gallery figcaption {
+      padding: 12px 16px;
+      font-size: 0.95rem;
+    }
+
+    .project-detail-description section + section {
+      margin-top: 32px;
+    }
+
+    .project-detail-facts {
+      display: grid;
+      grid-template-columns: minmax(0, 8rem) minmax(0, 1fr);
+      gap: 10px 16px;
+      padding: clamp(16px, 3vw, 24px);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      background: var(--color-light);
+    }
+
+    .project-detail-facts dt {
+      font-weight: 600;
+    }
+
+    .project-detail-facts dd {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .project-detail-table {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+    }
+
+    .project-detail-table th,
+    .project-detail-table td {
+      padding: 10px clamp(6px, 2vw, 14px);
+      border-bottom: 1px solid var(--color-border);
+      text-align: left;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+
+    .project-detail-table thead th {
+      background: var(--color-light);
+    }
+
+    @media (max-width: 860px) {
+      .project-detail-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 520px) {
+      .project-detail-facts {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+      }
+
+      .project-detail-facts dd + dt {
+        margin-top: 10px;
+      }
+
+      .project-detail-table {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Menu główne">
+      <a href="index.html#start" class="logo">
+        <img src="assets/logo1.png" alt="Logo Routel" class="logo-image" />
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Otwórz menu">
+        ☰
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="budownictwo.html">Budownictwo</a></li>
+        <li><a href="elektronika.html">Elektronika</a></li>
+        <li><a href="zapytaj.html">Kontakt i wycena</a></li>
+		    <li><a href="polityka.html">Polityka prywatności</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-content">
+        <h1>Budowa infrastruktury drogowej do obsługi 5 budynków mieszkalnych wielorodzinnych</h1>
+      </div>
+    </section>
+
+    <div class="projects-section">
+      <div class="projects-wrapper">
+        <a href="budownictwo.html" class="project-detail-back">
+          ← Wróć do projektów drogowych
+        </a>
+
+        <div class="project-detail-layout">
+         <section class="project-detail-gallery" aria-labelledby="gallery-title">
+  <h2 id="gallery-title">Zdjęcia i dokumentacja</h2>
+
+  <figure>
+    <a href="assets/pzt_zn.jpg" data-podglad aria-label="Powiększ zdjęcie z budowy">
+      <img
+        src="assets/pzt_zn.jpg"
+        alt="Wyciąg z PZTy"
+        loading="lazy"
+      />
+    </a>
+    <figcaption>Projekt zagospodarowania terenu</figcaption>
+  </figure>
+
+  <figure>
+    <a href="assets/pn_zn.jpg" data-podglad aria-label="Powiększ zdjęcie z budowy">
+      <img
+        src="assets/pn_zn.jpg"
+        alt="Wycinek z przekrojów normalnych"
+        loading="lazy"
+      />
+    </a>
+    <figcaption>Przekroje konstrukcyjne</figcaption>
+  </figure>
+
+  <figure>
+    <a href="assets/prof_zn.jpg" data-podglad aria-label="Powiększ zdjęcie z budowy">
+      <img
+        src="assets/prof_zn.jpg"
+        alt="Wycinek z profili podłużnych"
+        loading="lazy"
+      />
+    </a>
+    <figcaption>Wycinek z profili podłużnych</figcaption>
+  </figure>
+			 
+  <figure>
+    <a href="assets/szcz_zn.jpg" data-podglad aria-label="Powiększ zdjęcie z budowy">
+      <img
+        src="assets/szcz_zn.jpg"
+        alt="WWyciąg ze szczegółów konstrukcyjnych"
+        loading="lazy"
+      />
+    </a>
+    <figcaption>Wyciąg ze szczegółów konstrukcyjnych</figcaption>
+  </figure>
+          </section>
+
+          <div class="project-detail-description">
+            <section aria-labelledby="facts-title">
+              <h2 id="facts-title">Dane zadania</h2>
+
+              <dl class="project-detail-facts">
+                <dt>Nazwa zadania</dt>
+                <dd>Budowa infrastruktury drogowej dla 5 budynków mieszkalnych wielorodzinnych</dd>
+
+                <dt>Inwestor</dt>
+                <dd>Firma prywatna</dd>
+
+                <dt>Moja rola</dt>
+                <dd>Projektant</dd>
+
+                <dt>Status</dt>
+                <dd>Przygotowanie do budowy</dd>
+              </dl>
+            </section>
+
+            <section aria-labelledby="scope-title">
+              <h2 id="scope-title">Zakres opracowania</h2>
+              <p>
+                Zlecenie zakładowało wykonanie projektu technicznego/wykonawczego wraz z przedmiarem robót w zakresie 
+                branży drogowej. Inwestycja będzie obejmowała rozebranie istniejącej nawierzchni z płytek betonowych (tzw. "trylinka")
+                i bitumicznej, wykonanie robót ziemnych (wykopy, nasypy, korytowanie), wykonanie nowych konstrukcji nawierzchni oraz montaż
+                galanterii betonowej. Odwodnienie ma zostać zrealizowane poprzez wykonanie nawierzchni przepuszczalnej z kostki typu "eko"
+                oraz ekokraty. Dodatkowo w ramach osobnego projektu branży sanitarnej wybudowany zostanie system odwadniania.
+              </p>
+            </section>
+
+            <section aria-labelledby="parameters-title">
+              <h2 id="parameters-title">Parametry projektowe</h2>
+
+              <table class="project-detail-table" aria-labelledby="parameters-title">
+                <thead>
+                  <tr>
+                    <th scope="col">Parametr</th>
+                    <th scope="col">Rozwiązanie projektowane</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <th scope="row">Szerokość jezdni dojazdowej i manewrowej</th>
+                    <td>5,0 m</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Nawierzchnia jezdni</th>
+                    <td>kostka betonowa typu "eko"</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Nawierzchnia miejsc postojowych/th>
+                    <td>ekokrata</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Szerokość ciągów pieszych</th>
+                    <td>1,8 m</td>
+                  </tr>
+				           <tr>
+                    <th scope="row">Nawierzchnia ciągów pieszych</th>
+                    <td>kostka betonowa bezfaozwa</td>
+                  </tr>	
+                </tbody>
+              </table>
+            </section>
+
+            <section aria-labelledby="design-title">
+              <h2 id="design-title">Parametry projektowe</h2>
+
+              <dl class="project-detail-facts">
+                <dt>Długość łączna odcinków</dt>
+                <dd>810 mb</dd>
+
+                <dt>Klasa drogi</dt>
+                <dd>D</dd>
+
+                <dt>Prędkość do projektowania</dt>
+                <dd>30 km/h</dd>
+
+                <dt>Pochylenie poprzeczne</dt>
+                <dd>Jednostronne</dd>
+
+				        <dt>Powierzchnia wszystkich jezdni</dt>
+                <dd>3.081 m<sup>2</sup></dd>
+
+			        	<dt>Powierzchnia miejsc postojowych</dt>
+                <dd>2.417 m<sup>2</sup></dd>
+
+				        <dt>Powierzchnia ciągów pieszych</dt>
+                <dd>706 m<sup>2</sup></dd>
+              </dl>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Routel.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <dialog id="photo-dialog" class="photo-dialog" aria-label="Powiększone zdjęcie">
+  <form method="dialog">
+    <button
+      type="submit"
+      class="photo-dialog-close"
+      aria-label="Zamknij podgląd"
+      autofocus
+    >×</button>
+  </form>
+
+  <img id="photo-dialog-image" alt="" />
+</dialog>
+
+<script>
+  const photoDialog = document.getElementById('photo-dialog');
+  const photoDialogImage = document.getElementById('photo-dialog-image');
+
+  document.querySelectorAll('.project-detail-gallery a[data-podglad]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+        return;
+      }
+
+      event.preventDefault();
+
+      photoDialogImage.src = link.href;
+      photoDialogImage.alt = link.querySelector('img').alt;
+      photoDialog.showModal();
+    });
+  });
+</script>
+</body>
+</html>
